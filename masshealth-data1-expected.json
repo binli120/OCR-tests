@@ -1,0 +1,23 @@
+{
+  "first_name": "Jane",
+  "middle_initial": "M",
+  "last_name": "Johnson",
+  "date_of_birth": "03/12/1978",
+  "sex": "female",
+  "ssn": "123-45-6789",
+  "home_address": "456 Maple St., Apt. 2",
+  "city": "Worcester",
+  "state": "MA",
+  "zip": "01604",
+  "mailing_address": "same as home address",
+  "phone": "(508) 555-7890",
+  "email": "jane.j@gmail.com",
+  "needs_interpreter": "no",
+  "wants_help_paying": "yes",
+  "application_reasons": {
+    "losing_other_health_insurance": true,
+    "pregnant": false,
+    "disabled_or_blind": false,
+    "none_of_these": false
+  }
+}

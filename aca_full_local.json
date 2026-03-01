@@ -1,0 +1,3161 @@
+{
+  "form_variant": "ACA-3-0325",
+  "people": [],
+  "form_items": [
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "1",
+      "question_text": "First name, middle name, last name, and suffix",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "2",
+      "question_text": "Date of birth",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "3",
+      "question_text": "What is your email address?",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "4",
+      "question_text": "Street address",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "5",
+      "question_text": "Apartment or unit number",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "6",
+      "question_text": "City",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "7",
+      "question_text": "State",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "8",
+      "question_text": "ZIP code",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "9",
+      "question_text": "County",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "10",
+      "question_text": "Mailing address [_] Check if same as home address.",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "11",
+      "question_text": "Apartment or unit number",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "12",
+      "question_text": "City",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "13",
+      "question_text": "State",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "14",
+      "question_text": "ZIP code",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "15",
+      "question_text": "County",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "16",
+      "question_text": "Phone number",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "17",
+      "question_text": "Other phone number",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "18",
+      "question_text": "# of people listed on the application",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "19",
+      "question_text": "What is your preferred language, if not English? Spoken Written",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 3,
+      "section": "STEP 1) Person 1. Tell us about yourself. Please print clearly.",
+      "question_id": "20",
+      "question_text": "Is anyone on this application in prison or jail? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 4,
+      "section": "page_4",
+      "question_id": "1",
+      "question_text": "This section is to gather more information about the contact person named on page",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 4,
+      "section": "page_4",
+      "question_id": "1",
+      "question_text": "First name, middle name, last name, and suffix",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 4,
+      "section": "page_4",
+      "question_id": "2",
+      "question_text": "Relationship to you |",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 4,
+      "section": "page_4",
+      "question_id": "3",
+      "question_text": "Date of birth (mm/dd/yyyy)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 4,
+      "section": "page_4",
+      "question_id": "4",
+      "question_text": "What was your sex assigned at birth? [ |Male [_]Female.",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Male",
+        "Female"
+      ]
+    },
+    {
+      "page": 4,
+      "section": "page_4",
+      "question_id": "5",
+      "question_text": "Which best describes your current gender identity?",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Male",
+        "Female"
+      ]
+    },
+    {
+      "page": 5,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "6",
+      "question_text": "Which of these describes your current sexual orientation?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 5,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "7",
+      "question_text": "Are you of Hispanic or Latino origin or descent?",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "8",
+      "question_text": "Race (see page 27)",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 5,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "9",
+      "question_text": "Ethnicity (see page 27)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 5,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "10",
+      "question_text": "Do you have a Social Security number (SSN)? [_]Yes_ [_] No (optional if not applying)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 5,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "11",
+      "question_text": "If you get an Advance Premium Tax Credit (APTC), do you agree to file a federal tax return for the tax year when the credits are",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "a",
+      "question_text": "Are you legally married? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "b",
+      "question_text": "Do you plan to file a joint federal tax return with your spouse for the tax year for which you are applying? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "c",
+      "question_text": "Will you claim any dependents on your federal income tax return for the year for which you are applying? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 5,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "d",
+      "question_text": "If No, skip to question",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 6,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "2",
+      "question_text": "The statement is true for all people listed in the househol",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 6,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "12",
+      "question_text": "Are you applying for health or dental coverage for YOURSELF? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 6,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "13",
+      "question_text": "Are you a US citizen or US national? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 6,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "14",
+      "question_text": "If you are a noncitizen, do you have an eligible immigration status? [ |Yes [_]No. If No, go to Question",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 6,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "15",
+      "question_text": "Do you live with at least one child younger than 19, and are you the main person taking care of this child or children?",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 6,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "a",
+      "question_text": "If Yes, do you have an immigration document? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 6,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "b",
+      "question_text": "Did you use the same name on this application that you did to get your immigration status? [_|Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 6,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "c",
+      "question_text": "Did you arrive in the US after August 22,1996? [ |Yes [_]No",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "August"
+      ]
+    },
+    {
+      "page": 6,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "d",
+      "question_text": "Will you be claimed as a dependent on someone else's federal income tax return for the year for which you are applying?",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 6,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "d",
+      "question_text": "Are you an honorably discharged veteran or active-duty member of the US military, or the spouse or child of an honorably",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "16",
+      "question_text": "Are you living in Massachusetts, and do you either intend to reside here, even if you do not have a fixed address, or have you",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "17",
+      "question_text": "Do you have an injury, illness, or disability (including a disabling mental health condition) that has lasted or is expected to last",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "18",
+      "question_text": "Do you need reasonable accommodation because of a disability or an injury? C] Yes CT] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "19",
+      "question_text": "Are you pregnant? [_]Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "20",
+      "question_text": "Optional Do you have breast or cervical cancer? C] Yes C] No (Special coverage rules may apply.)",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "21",
+      "question_text": "Optional Are you HIV positive? C] Yes CT] No (MassHealth has special coverage rules for people with HIV.)",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "22",
+      "question_text": "Were you ever in foster care? C] Yes CT No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "23",
+      "question_text": "Do you have any income? [ ]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "24",
+      "question_text": "CURRENT JOB 1: Employer name and address Federal Tax ID#",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "26",
+      "question_text": "Average number of hours worked each WEEK",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "27",
+      "question_text": "Are you seasonally employed? [_|Yes_ [_|No. If Yes, which months do you work in a calendar year?",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "28",
+      "question_text": "CURRENT JOB 2: Employer name and address Federal Tax ID#",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "30",
+      "question_text": "Average number of hours worked each WEEK",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "31",
+      "question_text": "Are you seasonally employed? [_]Yes [_]No. If Yes, which months do you work in a calendar year?",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "32",
+      "question_text": "SELF-EMPLOYMENT: Are you self-employed? [_|Yes [ |No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "33",
+      "question_text": "Check all that apply. State the amount and how often you get it. NOTE: You do not need to tell us about child support,",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "a",
+      "question_text": "If Yes, in what state were you in foster care?",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "a",
+      "question_text": "Wages/tips (before taxes) $ []Weekly [_]Every2 weeks [ ]Twiceamonth [ ]Monthly [_] Quarterly",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "a",
+      "question_text": "Wages/tips (before taxes) $ [_]Weekly [_]Every2 weeks [ |Twiceamonth [_]Monthly [_] Quarterly",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "a",
+      "question_text": "IfYes,whattypeofworkdoyoudo?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "b",
+      "question_text": "Did you get healthcare through a state Medicaid program? [ |Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "b",
+      "question_text": "Income effective date",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "b",
+      "question_text": "[-|March [_]April [_]May [_]June [_]July [_]August [|Sept. [_]Oct. [-]Nov. [_]De",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "b",
+      "question_text": "On average, how much net income (profits or losses after business expenses are paid) will you get from this self-",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 7,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "c",
+      "question_text": "How many hours do you work per week?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 8,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "34",
+      "question_text": "Have you or will you receive income during this calendar year as a one-time-only payment? _[ |Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 8,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "35",
+      "question_text": "Will you receive income during the next calendar year as a one-time-only payment? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 8,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "36",
+      "question_text": "What deductions do you report on your income tax return?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 8,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "37",
+      "question_text": "What is your total expected income for the current calendar year?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 8,
+      "section": "STEP 2 Person 1 (continued)",
+      "question_id": "38",
+      "question_text": "What is your total expected income for next calendar year, if different?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "1",
+      "question_text": "First name, middle name, last name, and suffix",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "2",
+      "question_text": "Relationship to Person 1 Does this person live with Person1? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "3",
+      "question_text": "Date of birth (mm/dd/yyyy)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "4",
+      "question_text": "What was this person\u2019s sex assigned at birth? [|Male [_]|Female",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Male",
+        "Female"
+      ]
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "5",
+      "question_text": "Which best describes this person\u2019s current gender identity? Select up to five options.",
+      "answer_type": "multi_choice",
+      "options": [
+        "Male",
+        "Female"
+      ]
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "6",
+      "question_text": "Which of these describes this person\u2019s current sexual orientation? Select up to five options.",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "7",
+      "question_text": "Is this person of Hispanic or Latino origin or descent?",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "8",
+      "question_text": "Race (see page 27)",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "9",
+      "question_text": "Ethnicity (see page 27)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "10",
+      "question_text": "Does this person have a Social Security number (SSN)? [_]Yes_[_]| No (optional if not applying)",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "11",
+      "question_text": "If this person gets an Advance Premium Tax Credit (APTC), does this person agree to file a federal tax return for the tax year that",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "a",
+      "question_text": "Is this person legally married? [ |Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "b",
+      "question_text": "Does this person plan to file a joint federal tax return with a spouse for the tax year for which this person is applying?",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "c",
+      "question_text": "Will this person claim any dependents on this person's federal income tax return for the year for which this person is",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 9,
+      "section": "STEP 2 Person 2",
+      "question_id": "d",
+      "question_text": "If No, skip to question",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "12",
+      "question_text": "Is this person applying for health or dental coverage? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "13",
+      "question_text": "Is this person a US citizen or US national? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "14",
+      "question_text": "If this person is a noncitizen, do they have an eligible immigration status? C] Yes LC] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "15",
+      "question_text": "Does this person live with at least one child younger than 19, and is this person the main person taking care of this child or",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "16",
+      "question_text": "Is this person living in Massachusetts, and does this person either intend to reside here, even if they do not have a fixed",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "17",
+      "question_text": "Does this person have an injury, illness, or disability (including a disabling mental health condition) that has lasted or is",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "18",
+      "question_text": "Does this person need reasonable accommodation because of a disability or an injury? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "19",
+      "question_text": "Is this person pregnant? [_|Yes [_]|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "a",
+      "question_text": "If Yes, does this person have an immigration document? [_|Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "b",
+      "question_text": "Did this person use the same name on this application that they did to get their immigration status? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "c",
+      "question_text": "Did this person arrive in the US after August 22, 1996? C] Yes C] No",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "August"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "d",
+      "question_text": "Will this person be claimed as a dependent on someone else's federal income tax return for the year for which this person is",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 10,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "d",
+      "question_text": "Is this person an honorably discharged veteran or active-duty member of the US military, or the spouse or child of an",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "20",
+      "question_text": "Optional Does this person have breast or cervical cancer? [_|Yes [_|No (Special coverage rules may apply.)",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "21",
+      "question_text": "Optional Is this person HIV positive? [_|Yes [_|No (MassHealth has special coverage rules for people with HIV.)",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "22",
+      "question_text": "Was this person ever in foster care? [ |Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "23",
+      "question_text": "Does this person have any income? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "24",
+      "question_text": "CURRENT JOB 1: Employer name and address eves Tax ID#",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "26",
+      "question_text": "Average number of hours worked each WEEK",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "27",
+      "question_text": "Is this person seasonally employed? C] Yes C] No. If Yes, which months does this person work in a calendar year?",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "28",
+      "question_text": "CURRENT JOB 2: Employer name and address Federal Tax ID#",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "30",
+      "question_text": "Average number of hours worked each WEEK",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "31",
+      "question_text": "Is this person seasonally employed? [ |Yes_ [_]|No. If Yes, which months does this person work in a calendar year?",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "March",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "32",
+      "question_text": "SELF-EMPLOYMENT: Is this person self-employed? [_]Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "33",
+      "question_text": "Check all that apply. State the amount and how often this person gets it. NOTE: You do not need to tell us about child support,",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "a",
+      "question_text": "If Yes, in what state was this person in foster care?",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "a",
+      "question_text": "Wages/tips (before taxes) $ C] Weekly C] Every 2 weeks [_]Twice a month C] Monthly C] Quarterly",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "a",
+      "question_text": "Wages/tips (before taxes) $ [-]Weekly [_]|Every 2 weeks [_]Twiceamonth [_]Monthly [_] Quarterly",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "a",
+      "question_text": "If Yes, what type of work does this person do?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "b",
+      "question_text": "Was this person getting healthcare through a state Medicaid program? [_|Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "b",
+      "question_text": "Income effective date",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "b",
+      "question_text": "[-|March [_]April [-]May [_]June [_]July [_]August []Sept. [_]Oct. [-]Nov. [_]De",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "b",
+      "question_text": "[-|]March [_JApril [-]May [_]June [_]July [_]August [_]Sept. [Joct. [-]Nov. [_]De",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "March",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "b",
+      "question_text": "On average, how much net income (profits or losses after business expenses are paid) will this person get from this self-",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 11,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "c",
+      "question_text": "How many hours does this person work per week?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 12,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "34",
+      "question_text": "Has or will this person receive income during this calendar year as a one-time-only payment? _[_|Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 12,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "35",
+      "question_text": "Will this person receive income during the next calendar year as a one-time-only payment? [_|Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 12,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "36",
+      "question_text": "What deductions do they report on their income tax return?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 12,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "37",
+      "question_text": "What is this person's total expected income for the current calendar year?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 12,
+      "section": "STEP 2 Person 2 (continued)",
+      "question_id": "38",
+      "question_text": "What is this person's total expected income for next calendar year, if different?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "1",
+      "question_text": "First name, middle name, last name, and suffix",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "2",
+      "question_text": "Relationship to Person 1 [Relationship to Person2 to Person 2 Does this person live with Person 1? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "3",
+      "question_text": "Date of birth (mm/dd/yyyy)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "4",
+      "question_text": "What was this person\u2019s sex assigned at birth? [_|Male [_]Female.",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Male",
+        "Female"
+      ]
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "5",
+      "question_text": "Which best describes this person\u2019s current gender identity? Select up to five options.",
+      "answer_type": "multi_choice",
+      "options": [
+        "Male",
+        "Female"
+      ]
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "6",
+      "question_text": "Which of these describes this person\u2019s current sexual orientation? Select up to five options.",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "7",
+      "question_text": "Is this person of Hispanic or Latino origin or descent?",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "8",
+      "question_text": "Race (see page 27)",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "9",
+      "question_text": "Ethnicity (see page 27)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "10",
+      "question_text": "Does this person have a Social Security number (SSN)? C] Yes C] No (optional if not applying)",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "11",
+      "question_text": "If this person gets an Advance Premium Tax Credit (APTC), does this person agree to file a federal tax return for the tax year that",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "a",
+      "question_text": "Is this person legally married? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "b",
+      "question_text": "Does this person plan to file a joint federal tax return with a spouse for the tax year for which this person is applying?",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "c",
+      "question_text": "Will this person claim any dependents on this person's federal income tax return for the year for which this person is",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 13,
+      "section": "STEP 2) Person 3",
+      "question_id": "d",
+      "question_text": "If No, skip to question",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "12",
+      "question_text": "Is this person applying for health or dental coverage? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "13",
+      "question_text": "Is this person a US citizen or US national? [_|Yes [ |No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "14",
+      "question_text": "If this person is a noncitizen, do they have an eligible immigration status? C] Yes CT] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "15",
+      "question_text": "Does this person live with at least one child younger than 19, and is this person the main person taking care of this child or",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "16",
+      "question_text": "Is this person living in Massachusetts, and does this person either intend to reside here, even if they do not have a fixed",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "17",
+      "question_text": "Does this person have an injury, illness, or disability (including a disabling mental health condition) that has lasted or is",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "18",
+      "question_text": "Does this person need reasonable accommodation because of a disability or an injury? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "19",
+      "question_text": "Is this person pregnant? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "a",
+      "question_text": "If Yes, does this person have an immigration document? [_|Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "b",
+      "question_text": "Did this person use the same name on this application that they did to get their immigration status? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "c",
+      "question_text": "Did this person arrive in the US after August 22,1996? [ |Yes [_]No",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "August"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "d",
+      "question_text": "Will this person be claimed as a dependent on someone else's federal income tax return for the year for which this person is",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 14,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "d",
+      "question_text": "Is this person an honorably discharged veteran or active-duty member of the US military, or the spouse or child of an",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "20",
+      "question_text": "Optional Does this person have breast or cervical cancer? [_|Yes [_|No (Special coverage rules may apply.)",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "21",
+      "question_text": "Optional Is this person HIV positive? [_|Yes [_|No (MassHealth has special coverage rules for people with HIV.)",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "22",
+      "question_text": "Was this person ever in foster care? [ |Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "23",
+      "question_text": "Does this person have any income? [_|Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "24",
+      "question_text": "CURRENT JOB 1: Employer name and address eves Tax ID#",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "26",
+      "question_text": "Average number of hours worked each WEEK",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "27",
+      "question_text": "Is this person seasonally employed? [_|Yes_ [_]|No. If Yes, which months does this person work in a calendar year?",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "28",
+      "question_text": "CURRENT JOB 2: Employer name and address Federal Tax ID#",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "30",
+      "question_text": "Average number of hours worked each WEEK",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "31",
+      "question_text": "Is this person seasonally employed? [ |Yes_ [_]|No. If Yes, which months does this person work in a calendar year?",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "32",
+      "question_text": "SELF-EMPLOYMENT: Is this person self-employed? [ |Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "33",
+      "question_text": "Check all that apply. State the amount and how often this person gets it. NOTE: You do not need to tell us about child support,",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "a",
+      "question_text": "If Yes, in what state was this person in foster care?",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "a",
+      "question_text": "Wages/tips (before taxes) $ [_]Weekly [_]Every2 weeks [|Twicea month [_]|Monthly [_] Quarterly",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "a",
+      "question_text": "Wages/tips (before taxes) $ [-]Weekly [_]|Every 2 weeks [_]Twiceamonth [_]Monthly [_] Quarterly",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "a",
+      "question_text": "If Yes, what type of work does this person do?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "b",
+      "question_text": "Was this person getting healthcare through a state Medicaid program? [ |Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "b",
+      "question_text": "Income effective date",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "b",
+      "question_text": "[-|March [_]April [-]May [_]June [_]July [_]August []Sept. [_]Oct. [-]Nov. [_]De",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "b",
+      "question_text": "On average, how much net income (profits or losses after business expenses are paid) will this person get from this self-",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 15,
+      "section": "STEP 2 Person 3 (continued)",
+      "question_id": "c",
+      "question_text": "How many hours does this person work per week?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 16,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "34",
+      "question_text": "Has or will this person receive income during this calendar year as a one-time-only payment? _[_|Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 16,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "35",
+      "question_text": "Will this person receive income during the next calendar year as a one-time-only payment? [_|Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 16,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "36",
+      "question_text": "What deductions do they report on their income tax return?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 16,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "37",
+      "question_text": "What is this person's total expected income for the current calendar year?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 16,
+      "section": "STEP 2. Person 3 (continued)",
+      "question_id": "38",
+      "question_text": "What is this person's total expected income for next calendar year, if different?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "1",
+      "question_text": "First name, middle name, last name, and suffix",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "2",
+      "question_text": "Relationship to Person 1 [Relationship to Person2 to Person 2 Relationship to Person 3",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "3",
+      "question_text": "Date of birth (mm/dd/yyyy)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "4",
+      "question_text": "What was this person\u2019s sex assigned at birth? [|Male [_]|Female.",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Male",
+        "Female"
+      ]
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "5",
+      "question_text": "Which best describes this person\u2019s current gender identity? Select up to five options.",
+      "answer_type": "multi_choice",
+      "options": [
+        "Male",
+        "Female"
+      ]
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "6",
+      "question_text": "Which of these describes this person\u2019s current sexual orientation? Select up to five options.",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "7",
+      "question_text": "Is this person of Hispanic or Latino origin or descent?",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "8",
+      "question_text": "Race (see page 27)",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "9",
+      "question_text": "Ethnicity (see page 27)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "10",
+      "question_text": "Does this person have a Social Security number (SSN)? [_|Yes_ [_] No (optional if not applying)",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "11",
+      "question_text": "If this person gets an Advance Premium Tax Credit (APTC), does this person agree to file a federal tax return for the tax year that",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "a",
+      "question_text": "Is this person legally married? [ |Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "b",
+      "question_text": "Does this person plan to file a joint federal tax return with a spouse for the tax year for which this person is applying?",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "c",
+      "question_text": "Will this person claim any dependents on this person's federal income tax return for the year for which this person is",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 17,
+      "section": "STEP 2) Person 4 (If more than 4 people, this is Person )",
+      "question_id": "d",
+      "question_text": "If No, skip to question",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "12",
+      "question_text": "Is this person applying for health or dental coverage? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "13",
+      "question_text": "Is this person a US citizen or US national? [_|Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "14",
+      "question_text": "If this person is a noncitizen, do they have an eligible immigration status? C] Yes LC] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "15",
+      "question_text": "Does this person live with at least one child younger than 19, and is this person the main person taking care of this child or",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "16",
+      "question_text": "Is this person living in Massachusetts, and does this person either intend to reside here, even if they do not have a fixed",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "17",
+      "question_text": "Does this person have an injury, illness, or disability (including a disabling mental health condition) that has lasted or is",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "18",
+      "question_text": "Does this person need reasonable accommodation because of a disability or an injury? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "19",
+      "question_text": "Is this person pregnant? [_|Yes [_]|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "a",
+      "question_text": "If Yes, does this person have an immigration document? [_|Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "b",
+      "question_text": "Did this person use the same name on this application that they did to get their immigration status? C] Yes C] No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "c",
+      "question_text": "Did this person arrive in the US after August 22,1996? [_|Yes [_]No",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "August"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "d",
+      "question_text": "Will this person be claimed as a dependent on someone else's federal income tax return for the year for which this person is",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 18,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "d",
+      "question_text": "Is this person an honorably discharged veteran or active-duty member of the US military, or the spouse or child of an",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "20",
+      "question_text": "Optional Does this person have breast or cervical cancer? [_|Yes [_|No (Special coverage rules may apply.)",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "21",
+      "question_text": "Optional Is this person HIV positive? [_|Yes [_|No (MassHealth has special coverage rules for people with HIV.)",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "22",
+      "question_text": "Was this person ever in foster care? [ |Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "23",
+      "question_text": "Does this person have any income? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "24",
+      "question_text": "CURRENT JOB 1: Employer name and address eves Tax ID#",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "26",
+      "question_text": "Average number of hours worked each WEEK",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "27",
+      "question_text": "Is this person seasonally employed? [_|Yes_ [_]|No. If Yes, which months does this person work in a calendar year?",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "28",
+      "question_text": "CURRENT JOB 2: Employer name and address Federal Tax ID#",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "30",
+      "question_text": "Average number of hours worked each WEEK",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "31",
+      "question_text": "Is this person seasonally employed? [ |Yes_ [_]|No. If Yes, which months does this person work in a calendar year?",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "Yes",
+        "No",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "32",
+      "question_text": "SELF-EMPLOYMENT: Is this person self-employed? [ |Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "33",
+      "question_text": "Check all that apply. State the amount and how often this person gets it. NOTE: You do not need to tell us about child support,",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "a",
+      "question_text": "If Yes, in what state was this person in foster care?",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "a",
+      "question_text": "Wages/tips (before taxes) $ [_]Weekly [_]Every2 weeks [|Twicea month [_]|Monthly [_] Quarterly",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "a",
+      "question_text": "Wages/tips (before taxes) $ [-]Weekly [_]|Every 2 weeks [_]Twiceamonth [_]Monthly [_] Quarterly",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "a",
+      "question_text": "If Yes, what type of work does this person do?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "b",
+      "question_text": "Was this person getting healthcare through a state Medicaid program? [ |Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "b",
+      "question_text": "Income effective date",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "b",
+      "question_text": "[-]March [_]April [-]May [_]June [_]July [-]August []Sept. [-]Oct. [-]Nov. [[] De",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "b",
+      "question_text": "[-|March [_]April [-]May [_]June [_]July [_]August []Sept. [_]Oct. [-]Nov. [_]De",
+      "answer_type": "single_or_multi_choice",
+      "options": [
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August"
+      ]
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "b",
+      "question_text": "On average, how much net income (profits or losses after business expenses are paid) will this person get from this self-",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 19,
+      "section": "STEP 2. Person 4 (continued)",
+      "question_id": "c",
+      "question_text": "How many hours does this person work per week?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 20,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "34",
+      "question_text": "Has or will this person receive income during this calendar year as a one-time-only payment? [_|Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 20,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "35",
+      "question_text": "Will this person receive income during the next calendar year as a one-time-only payment? [_|Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 20,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "36",
+      "question_text": "What deductions do they report on their income tax return?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 20,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "37",
+      "question_text": "What is this person's total expected income for the current calendar year?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 20,
+      "section": "STEP 2 Person 4 (continued)",
+      "question_id": "38",
+      "question_text": "What is this person's total expected income for next calendar year, if different?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 21,
+      "section": "STEP 5 Your Household's Health Coverage",
+      "question_id": "1",
+      "question_text": "Is anyone listed on this application offered health coverage from a job but NOT ENROLLED init? [ |Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 21,
+      "section": "STEP 5 Your Household's Health Coverage",
+      "question_id": "2",
+      "question_text": "Does anyone qualify for or is anyone enrolled in any of the following types of health coverage? [_|Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 22,
+      "section": "STEP 7) Parental Information",
+      "question_id": "1",
+      "question_text": "Was any child adopted bya single parent? [_]Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 22,
+      "section": "STEP 7) Parental Information",
+      "question_id": "2",
+      "question_text": "Does any child have a parent who has died? _[ |Yes [ |No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 22,
+      "section": "STEP 7) Parental Information",
+      "question_id": "3",
+      "question_text": "Does any child have a parent whose identity is unknown? [_|Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 23,
+      "section": "STEP 3 ) Read and sign this application.",
+      "question_id": "1",
+      "question_text": "MassHealth may require eligible persons to enroll in If MassHealth puts a lien against such property and the",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 23,
+      "section": "STEP 3 ) Read and sign this application.",
+      "question_id": "2",
+      "question_text": "Employers of eligible persons may be notified and billed in",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 23,
+      "section": "STEP 3 ) Read and sign this application.",
+      "question_id": "3",
+      "question_text": "may have to pay a premium for health coverage for myself term care in a nursing home or other medical institution,",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 23,
+      "section": "STEP 3 ) Read and sign this application.",
+      "question_id": "4",
+      "question_text": "MassHealth has the right to pursue and get money money from a Special Needs Trust belonging to an eligible",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 23,
+      "section": "STEP 3 ) Read and sign this application.",
+      "question_id": "5",
+      "question_text": "Aparent and/or guardian of minor children must agree to days of learning of the change. Eligible persons can make",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 23,
+      "section": "STEP 3 ) Read and sign this application.",
+      "question_id": "6",
+      "question_text": "Eligible persons who are injured in an accident, or in some You can also report changes in any of the following ways.",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 23,
+      "section": "STEP 3 ) Read and sign this application.",
+      "question_id": "7",
+      "question_text": "Eligible persons must tell MassHealth or the Health Safety e Send the change information to",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 23,
+      "section": "STEP 3 ) Read and sign this application.",
+      "question_id": "8",
+      "question_text": "The status of thi licati be shared with a hospital . .",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 23,
+      "section": "STEP 3 ) Read and sign this application.",
+      "question_id": "9",
+      "question_text": "To the extent permitted by law, after notice and an information about health insurance coverage for such",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 23,
+      "section": "STEP 3 ) Read and sign this application.",
+      "question_id": "10",
+      "question_text": "To the extent permitted by law, and unless exceptions",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 24,
+      "section": "page_24",
+      "question_id": "14",
+      "question_text": "MassHealth, the Massachusetts Health Connector, and the - providing personal information about them, including",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 24,
+      "section": "page_24",
+      "question_id": "15",
+      "question_text": "In connection with the eligibility and enrollment process, documents and providing information about any change",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 24,
+      "section": "page_24",
+      "question_id": "16",
+      "question_text": "Under federal law, discrimination is not permitted on",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 24,
+      "section": "page_24",
+      "question_id": "17",
+      "question_text": "agree to allow the Massachusetts Health Connector to applicable) about these rights and responsibilities so they",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 24,
+      "section": "page_24",
+      "question_id": "18",
+      "question_text": "agree that MassHealth or anyone acting on its behalf may services;",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 24,
+      "section": "page_24",
+      "question_id": "19",
+      "question_text": "have read or have had read to me the information on this listed on this application.",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 24,
+      "section": "page_24",
+      "question_id": "20",
+      "question_text": "have permission from all persons listed on this application 651) the Social Security Administration at (800) 772-1213,",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 24,
+      "section": "page_24",
+      "question_id": "21",
+      "question_text": "understand my rights and responsibilities and the rights",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 25,
+      "section": "page_25",
+      "question_id": "A",
+      "question_text": "Section 33 for TAFDC and EAED",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 25,
+      "section": "page_25",
+      "question_id": "C",
+      "question_text": "2011-2036) for SNAP and under M.G.L.",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 25,
+      "section": "page_25",
+      "question_id": "c",
+      "question_text": "18",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 25,
+      "section": "page_25",
+      "question_id": "C",
+      "question_text": "DTA uses SSNs to:",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 26,
+      "section": "page_26",
+      "question_id": "a",
+      "question_text": "ay _ Work rules for SNAP clients: If you get SNAP benefits and are",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 27,
+      "section": "page_27",
+      "question_id": "1",
+      "question_text": "Aggravated sexual abuse under section 2241 of title 18,",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 27,
+      "section": "page_27",
+      "question_id": "2",
+      "question_text": "Murder under section 1111 of title 18, U.S.",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 27,
+      "section": "page_27",
+      "question_id": "3",
+      "question_text": "Any offense under chapter 110 of title 18, U.S.",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 27,
+      "section": "page_27",
+      "question_id": "C",
+      "question_text": ";",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 28,
+      "section": "STEP 9 ) Send us your completed application.",
+      "question_id": "a",
+      "question_text": "us. More information on how to",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 28,
+      "section": "STEP 9 ) Send us your completed application.",
+      "question_id": "a",
+      "question_text": "us. If you have any questions about the voter registration process, or if you need",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 28,
+      "section": "STEP 9 ) Send us your completed application.",
+      "question_id": "c",
+      "question_text": "state.m",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "1",
+      "question_text": "Employee name (first, middle, last)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "2",
+      "question_text": "Employee Social Security number",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "4",
+      "question_text": "Employer name",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "5",
+      "question_text": "Federal Tax ID (if known)",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "6",
+      "question_text": "Employer address",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "7",
+      "question_text": "Employer phone number",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "8",
+      "question_text": "City",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "10",
+      "question_text": "ZIP code",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "11",
+      "question_text": "Who can we contact about employee health coverage at this job?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "12",
+      "question_text": "Phone number (if different from above)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "13",
+      "question_text": "Email address",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "16",
+      "question_text": "What change will the employer make for the new plan year (if known)?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "a",
+      "question_text": "Is atleast one person on this application currently eligible for or enrolled in coverage offered by this employer, or will at",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "a",
+      "question_text": "What is the name of the lowest cost individual health plan offered to the employee?*",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "a",
+      "question_text": "What is the name of the lowest cost health plan to cover the other household members who qualify through the employer?",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "a",
+      "question_text": "Employer will not offer health coverage. Coverage end date (mm/dd/yyyy)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "b",
+      "question_text": "If any person is in a waiting or probationary period, when can this person enroll in coverage? (mm/dd/yyyy)",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "b",
+      "question_text": "Does the health plan offered by the employer meet the minimum value standard for coverage? [_|Yes [_]No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "b",
+      "question_text": "Does this health plan offered by the employer meet the minimum value standard for coverage? [_]Yes [_|No",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "b",
+      "question_text": "The person plans to drop employer\u2019s health coverage. Coverage end date (mm/dd/yyyy)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "c",
+      "question_text": "How much would this employee pay in premiums for this plan? $",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "c",
+      "question_text": "Employer will start offering health coverage to employees or change the premium for the lowest-cost individual or family",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 30,
+      "section": "page_30",
+      "question_id": "d",
+      "question_text": "How often would this employee pay this amount?",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 31,
+      "section": "page_31",
+      "question_id": "1",
+      "question_text": "Name (first, middle, last)",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 31,
+      "section": "page_31",
+      "question_id": "2",
+      "question_text": "Member of a federally recognized tribe?",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 31,
+      "section": "page_31",
+      "question_id": "3",
+      "question_text": "Member of a Massachusetts-recognized tribe?",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 31,
+      "section": "page_31",
+      "question_id": "4",
+      "question_text": "Has this person ever gotten a service from the Indian",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 31,
+      "section": "page_31",
+      "question_id": "5",
+      "question_text": "Certain money received may not be counted for",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 32,
+      "section": "page_32",
+      "question_id": "1",
+      "question_text": "Condition",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 32,
+      "section": "page_32",
+      "question_id": "2",
+      "question_text": "Accommodation",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 33,
+      "section": "page_33",
+      "question_id": "1",
+      "question_text": "An authorized representative can be a friend, family member, relative, or other person or organization of your choosing who",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 33,
+      "section": "page_33",
+      "question_id": "2",
+      "question_text": "If you cannot designate an authorized representative in writing and you do not have an existing authorized representative or",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 33,
+      "section": "page_33",
+      "question_id": "3",
+      "question_text": "An authorized representative can also be someone who has been appointed by law to act on your behalf, or on behalf of",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 33,
+      "section": "page_33",
+      "question_id": "4",
+      "question_text": "A Section Ill authorized representative may be a legal guardian, conservator, holder of power of attorney, or health care proxy,",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 34,
+      "section": "page_34",
+      "question_id": "47",
+      "question_text": "10, and 45",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 34,
+      "section": "page_34",
+      "question_id": "55",
+      "question_text": "260(f).",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 34,
+      "section": "page_34",
+      "question_id": "C",
+      "question_text": "F.R. part 431, subpart F, 42",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 34,
+      "section": "page_34",
+      "question_id": "C",
+      "question_text": "F.R. \u00a7 4",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 34,
+      "section": "page_34",
+      "question_id": "C",
+      "question_text": "F.R. \u00a7 1",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 35,
+      "section": "page_35",
+      "question_id": "55",
+      "question_text": "260(f).",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 35,
+      "section": "page_35",
+      "question_id": "77",
+      "question_text": "10, and 45 CFR \u00a71",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "1",
+      "question_text": "Confirm your citizenship. You can use this form to:",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "2",
+      "question_text": "Print your name: last name, first name, middle name or initial. * register or pre-register to vote in Massachusetts; and/or",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "3",
+      "question_text": "Print your former name, if applicable. * update your name, address, and political party.",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "4",
+      "question_text": "Print the address where you live now: number and street name or rural + ist ister to vote in M husetts t",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "5",
+      "question_text": "Print the address where you receive all your mail, if it is different from the * be at least 16 years ol",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "6",
+      "question_text": "Print your date of birth: month, day and year. If you are 16 or 17 years Penalty for Illegal Registration: Fine of not more than",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "7",
+      "question_text": "Federal law requires that you provide your driver's license number to \u2014\u2014 :",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "8",
+      "question_text": "It is optional to provide your telephone number. If you include your be verified through the Registry of Motor Vehicles and the Commissioner of",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "9",
+      "question_text": "Check a party, \u2018no party\u2019 or print a political designation (not a party) this information, you must provide identification either with this application or",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "10",
+      "question_text": "Print the address where you were last registered to vote. at your polling location when you go to vote. Sufficient identification includes",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "12",
+      "question_text": "Read the oath. north tUsing landmarks, draw the",
+      "answer_type": "text_or_unknown",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "13",
+      "question_text": "Print today\u2019s date. location of the place where you live",
+      "answer_type": "text",
+      "options": []
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "14",
+      "question_text": "Sign your name. west east if you cannot describe that location",
+      "answer_type": "single_choice_yes_no",
+      "options": [
+        "Yes",
+        "No"
+      ]
+    },
+    {
+      "page": 37,
+      "section": "page_37",
+      "question_id": "41",
+      "question_text": "Ifa person is helping vou because vou are physically unable to sign this a copy of a current and valid photo identification, current utility bill, bank",
+      "answer_type": "text_or_unknown",
+      "options": []
+    }
+  ],
+  "filled_entries": [],
+  "checked_options": [],
+  "normalized_fields": {},
+  "extraction_method": "local_ocr",
+  "engine": "local_ocr",
+  "page_count_processed": 38
+}
