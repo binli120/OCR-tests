@@ -1009,6 +1009,193 @@ def infer_answer_type(question_text: str, options: list[str]) -> str:
     return "text_or_unknown"
 
 
+def marker_is_checked(marker: str) -> bool:
+    m = marker.strip()
+    return m in {"x", "X", "v", "V", "✓", "✔", "☑", "/"}
+
+
+def marker_is_unchecked(marker: str) -> bool:
+    m = marker.strip()
+    return m in {"", "_", " ", "-", "o", "O", "☐", "□"}
+
+
+def normalize_option_key(value: str) -> str:
+    return sanitize_line(value).lower()
+
+
+def extract_marked_option_candidates(text: str) -> list[tuple[str, bool]]:
+    candidates: list[tuple[str, bool]] = []
+    if not text:
+        return candidates
+
+    # Pattern 1: marker before option label, e.g. "[/]Yes [_] No"
+    marker_matches = list(re.finditer(r"\[\s*([^\]]?)\s*\]", text))
+    for i, m in enumerate(marker_matches):
+        marker = m.group(1)
+        start = m.end()
+        end = marker_matches[i + 1].start() if i + 1 < len(marker_matches) else len(text)
+        label = sanitize_line(text[start:end])
+        if not label:
+            continue
+        label = re.sub(r"^\W+", "", label)
+        label = re.split(r"(?=\s+\(|\s+[.;])", label, maxsplit=1)[0].strip()
+        words = label.split()
+        if len(words) > 8:
+            label = " ".join(words[:8])
+        if not label:
+            continue
+        if marker_is_checked(marker):
+            candidates.append((label, True))
+        elif marker_is_unchecked(marker):
+            candidates.append((label, False))
+
+    # Pattern 2: explicit check symbol before label.
+    for m in re.finditer(r"(☑|✓|✔)\s*([A-Za-z][A-Za-z0-9,/'() .\-]{1,80})", text):
+        label = sanitize_line(m.group(2))
+        if label:
+            candidates.append((label, True))
+
+    # Pattern 3: label before marker, e.g. "Yes [x] No [_]".
+    # Apply only when marker-before-label pattern is not present to avoid conflicts.
+    if not marker_matches:
+        for m in re.finditer(
+            r"\b([A-Za-z][A-Za-z0-9,/'() .\-]{1,40}?)\s*\[\s*([^\]]?)\s*\]",
+            text,
+        ):
+            label = sanitize_line(m.group(1))
+            marker = m.group(2)
+            if not label:
+                continue
+            if marker_is_checked(marker):
+                candidates.append((label, True))
+            elif marker_is_unchecked(marker):
+                candidates.append((label, False))
+
+    # Deduplicate while preserving order.
+    seen: set[tuple[str, bool]] = set()
+    out: list[tuple[str, bool]] = []
+    for label, checked in candidates:
+        key = (normalize_option_key(label), checked)
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append((label, checked))
+    return out
+
+
+def match_label_to_options(label: str, options: list[str]) -> str | None:
+    if not options:
+        return None
+    lk = normalize_option_key(label)
+    if not lk:
+        return None
+
+    # Exact match first.
+    for opt in options:
+        ok = normalize_option_key(opt)
+        if not ok:
+            continue
+        if lk == ok:
+            return opt
+
+    # Token subset fallback ("hispanic" -> "Yes Hispanic or Latino").
+    l_tokens = [t for t in lk.split() if len(t) >= 2]
+    l_set = set(l_tokens)
+    for opt in options:
+        ok = normalize_option_key(opt)
+        if not ok:
+            continue
+        o_set = set(t for t in ok.split() if len(t) >= 2)
+        if not o_set:
+            continue
+        if l_set and (l_set.issubset(o_set) or o_set.issubset(l_set)):
+            return opt
+
+    # Token overlap fallback.
+    l_tokens = [t for t in lk.split() if len(t) >= 2]
+    best_opt: str | None = None
+    best_score = 0.0
+    for opt in options:
+        ok = normalize_option_key(opt)
+        if not ok:
+            continue
+        o_tokens = set(t for t in ok.split() if len(t) >= 2)
+        if not o_tokens:
+            continue
+        overlap = sum(1 for t in l_tokens if t in o_tokens) / max(1, len(l_tokens))
+        if overlap > best_score:
+            best_score = overlap
+            best_opt = opt
+    return best_opt if best_score >= 0.5 else None
+
+
+def infer_value_from_question_text(
+    question_text: str,
+    options: list[str],
+    answer_type: str,
+) -> Any | None:
+    marked = extract_marked_option_candidates(question_text)
+    checked_labels = [label for label, is_checked in marked if is_checked]
+    if checked_labels:
+        matched: list[str] = []
+        if options:
+            for label in checked_labels:
+                opt = match_label_to_options(label, options)
+                if opt and opt not in matched:
+                    matched.append(opt)
+        else:
+            for label in checked_labels:
+                if label not in matched:
+                    matched.append(label)
+
+        if matched:
+            if answer_type in {"multi_choice"}:
+                return matched
+            return matched[0]
+
+    # Secondary inference for yes/no when options exist but label extraction was noisy.
+    if options and {normalize_option_key(o) for o in options} == {"yes", "no"}:
+        if re.search(r"\[\s*[/xv✓✔☑]\s*\]\s*yes", question_text, re.IGNORECASE):
+            return "Yes"
+        if re.search(r"\[\s*[/xv✓✔☑]\s*\]\s*no", question_text, re.IGNORECASE):
+            return "No"
+    return None
+
+
+def attach_values_to_form_items(
+    form_items: list[dict[str, Any]],
+    filled_entries: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    # Build fast lookup by page + question id.
+    by_page_qid: dict[tuple[int, str], list[dict[str, Any]]] = {}
+    for entry in filled_entries:
+        page = int(entry.get("page", 0))
+        qid = str(entry.get("question", "")).strip().lower()
+        by_page_qid.setdefault((page, qid), []).append(entry)
+
+    enriched: list[dict[str, Any]] = []
+    for item in form_items:
+        page = int(item.get("page", 0))
+        qid = str(item.get("question_id", "")).strip().lower()
+        qtext = str(item.get("question_text", ""))
+        options = item.get("options", []) if isinstance(item.get("options"), list) else []
+        answer_type = str(item.get("answer_type", ""))
+
+        value = infer_value_from_question_text(qtext, options, answer_type)
+
+        if value is None:
+            matches = by_page_qid.get((page, qid), [])
+            if matches:
+                # Keep first detected value for deterministic output.
+                first_val = str(matches[0].get("value", "")).strip()
+                value = first_val if first_val else None
+
+        updated = dict(item)
+        updated["value"] = value
+        enriched.append(updated)
+    return enriched
+
+
 def extract_form_items(page_texts: list[str], page_number_offset: int = 0) -> list[dict[str, Any]]:
     question_re = re.compile(r"^\s*((?:\d{1,2}|[a-d]))\.\s*(.*\S)\s*$", re.IGNORECASE)
     items: list[dict[str, Any]] = []
@@ -1195,6 +1382,7 @@ def parse_masshealth_fields(page_texts: list[str], page_number_offset: int = 0) 
     form_items = extract_form_items(page_texts, page_number_offset=page_number_offset)
     if variant == "ACA-3-0325":
         form_items = enrich_aca_form_items(form_items)
+    form_items = attach_values_to_form_items(form_items, filled_entries)
 
     return {
         "form_variant": variant,
